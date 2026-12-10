@@ -1,5 +1,5 @@
 import pygame
-from UI.theme import WIDTH, HEIGHT, BOARD_SIZE, THEME, DIFFICULTY_DEPTHS, load_fonts
+from UI.theme import WIDTH, HEIGHT, SQUARE_SIZE, THEME, DIFFICULTY_DEPTHS, load_fonts
 from UI.board_ui import BoardUI, ROWS, COLS
 from UI.screens import ScreenUI
 from ALG.algoritm import minimax
@@ -8,7 +8,7 @@ from logic.Rule1 import BLACK, RED
 from logic.Rule2 import Board
 
 Board.evaluate = evaluate
-SQUARE_SIZE = BOARD_SIZE // COLS
+SQUARE_SIZE = SQUARE_SIZE // COLS
 
 pygame.init()
 

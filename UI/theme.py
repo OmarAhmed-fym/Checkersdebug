@@ -1,7 +1,7 @@
 import pygame
 
 # --- Window & Layout Dimensions ---
-BOARD_SIZE = 640
+SQUARE_SIZE = 640
 HUD_HEIGHT = 0
 WIDTH = BOARD_SIZE
 HEIGHT = BOARD_SIZE + HUD_HEIGHT
